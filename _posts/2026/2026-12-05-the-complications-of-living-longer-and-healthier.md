@@ -14,7 +14,7 @@ categories:
 
 *An illustration of the daily choices behind a longer, healthier life.*
 
-> इच्छा हु आगाससमा अणंतिया।
+> इच्छा हु आगाससमा अणन्तिया।
 >
 > Desires are infinite, like the sky.
 >
@@ -88,7 +88,7 @@ A [2018 meta-analysis](https://pubmed.ncbi.nlm.nih.gov/30239559/) of 28 randomiz
 
 There is also interesting research on the relationship between dietary fiber, gut bacteria and kidney health. [Studies in patients with chronic kidney disease](https://pmc.ncbi.nlm.nih.gov/articles/PMC11860371/) suggest that dietary fiber may reduce certain gut-derived uremic toxins. Whether this translates into improved kidney filtration is less clear.
 
-I intend to add a level tablespoon of [NOW psyllium husk powder](https://www.nowfoods.com/products/supplements/psyllium-husk-powder) to my morning smoothie, gradually increasing the amount and consuming it with sufficient water. The tablespoon I am planning for is about 9 g, a little less than the median dose in the trials.
+I intend to add a level tablespoon of [NOW psyllium husk powder](https://www.nowfoods.com/products/supplements/psyllium-husk-powder) to my morning smoothie, gradually increasing the amount. NOW recommends mixing it with at least 12 oz of water or juice and drinking it promptly, followed by plenty of fluids through the day. I will make sure my smoothie is sufficiently liquid and drink water alongside it. The tablespoon I am planning for is about 9 g, a little less than the median dose in the trials.
 
 It is perhaps one of the least expensive and better-researched additions to my nutritional supplements.
 
@@ -167,7 +167,7 @@ The following charts show a projected example of my daily nutritional intake, ba
 
 [![Estimated combined supplement facts for the proposed regimen, with vitamins, minerals and percentages of FDA Daily Values](/assets/images/2026/nutritional-supplements/05-supplement-facts.png)](/assets/images/2026/nutritional-supplements/05-supplement-facts.png)
 
-*The estimated supplement contribution, excluding food and modeling a pause of the separate B12 tablet. These are FDA Daily Values, not personal targets.*
+*The estimated contribution from pills and drops, excluding food, whey and psyllium, and modeling a pause of the separate B12 tablet. These are FDA Daily Values, not personal targets.*
 
 | Nutrient | Amount | % DV |
 |---|---:|---:|
@@ -194,7 +194,7 @@ The following charts show a projected example of my daily nutritional intake, ba
 | Chromium | 12.5 mcg | 36% |
 | Potassium | 99 mg | 2% |
 
-Other compounds: astaxanthin 12 mg, K2 approximately 12–17 mcg, omega-3 ALA 250 mg, omega-6 90 mg, omega-9 340 mg. This table models the proposed pause of the separate B12 tablet; if I continue taking it, combined B12 would be 1,012.5 mcg. The table includes supplements only, not food. Percentages use FDA Daily Values, which are not safety limits or personalized requirements.
+Other compounds: astaxanthin 12 mg, K2 approximately 12–17 mcg, omega-3 ALA 250 mg, omega-6 90 mg, omega-9 340 mg. This table models the proposed pause of the separate B12 tablet; if I continue taking it, combined B12 would be 1,012.5 mcg. The table includes pills and drops only, excluding food, whey and psyllium. Percentages use FDA Daily Values, which are not safety limits or personalized requirements.
 
 Interestingly, even after reducing my multivitamin to one tablet, I am getting several times the [FDA Daily Value](https://www.fda.gov/food/nutrition-facts-label/daily-value-nutrition-and-supplement-facts-labels) of some vitamins from supplements alone. I may eventually switch to a lower-potency multivitamin.
 
