@@ -1,21 +1,21 @@
-last_updated: '2026-12-18T06:02:28.711545+00:00'
+last_updated: '2026-12-19T05:50:45.032760+00:00'
 posts:
-- pageviews: 2468
+- pageviews: 2463
   path: /
   title: Vaibhav Bhandari Homepage
-- pageviews: 237
+- pageviews: 238
   path: /bookmarks
   title: bookmarks
-- pageviews: 136
-  path: /security-news
-  title: Security News
 - pageviews: 135
   path: /2026/03/12/ai-assisted-grading-canvas-api-claude/
   title: AI-Assisted Grading with Canvas API and Claude
+- pageviews: 135
+  path: /security-news
+  title: Security News
 - pageviews: 110
   path: /2025/08/28/tattvartha-sutra/
   title: Tattvartha Sutra
-- pageviews: 109
+- pageviews: 108
   path: /posts-by-year/
   title: Posts By Year!
 - pageviews: 103
@@ -27,6 +27,6 @@ posts:
 - pageviews: 96
   path: /2024/02/02/7-powers/
   title: Business Strategy - "7 Powers" by Hamilton Helmer
-- pageviews: 94
-  path: /2026/07/04/skill-hell-and-how-to-get-out-of-it/
-  title: Skill Hell, and How to Get Out of It
+- pageviews: 95
+  path: /pm-news
+  title: Product Management News
